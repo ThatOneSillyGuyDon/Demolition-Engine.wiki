@@ -104,7 +104,7 @@ function onCreatePost()
  		end
  		for i = 0, getProperty('unspawnNotes.length')-1 do
  			if not getPropertyFromGroup('unspawnNotes', i, 'mustPress') then
- 				setPropertyFromGroup('unspawnNotes', i, 'texture', 'epicUI/DADNOTE_assets'); --same thing as the first one
+ 				setPropertyFromGroup('unspawnNotes', i, 'texture', 'Skins/DADNOTE_assets'); --same thing as the first one
  			end
  		end
  	end
