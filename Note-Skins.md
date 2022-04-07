@@ -92,4 +92,23 @@ NOTE: you do not need to worry about lowercasing everything here, but, it is cas
 
 After that, compile your game, and your character should have the note skin you want it to have!
 
-###### (The note skin will appear on the corresponding character, regardless of the song)
+(The note skin will appear on the corresponding character, regardless of the song)
+
+### If you’re lazy, or don’t have a powerful enough PC to do this, there’s always a Lua option for this:
+
+```lua
+function onCreatePost()
+ 	if dadName == 'dad' then --replace the name for your character name
+ 		for i=0,4,1 do
+ 		setPropertyFromGroup('opponentStrums', i, 'texture', 'Skins/DADNOTE_assets') --replace this with your note skin
+ 		end
+ 		for i = 0, getProperty('unspawnNotes.length')-1 do
+ 			if not getPropertyFromGroup('unspawnNotes', i, 'mustPress') then
+ 				setPropertyFromGroup('unspawnNotes', i, 'texture', 'epicUI/DADNOTE_assets'); --same thing as the first one
+ 			end
+ 		end
+ 	end
+ end
+```
+
+### -Player Note Skins Currently Being Worked On-
