@@ -1,3 +1,5 @@
+# Icon Format
+
 As you all have noticed by now, there is a new icon format, due to winning icons, don’t worry, it’s not that much of a difference!
 
 The one you’re probably used to is this format below:
