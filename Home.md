@@ -8,6 +8,6 @@ As of now, there is not much to this engine, for it’s completely new, but, it 
 
 For now, you can take a look at the following pages available here or on the sidebar as of now:
 
-- **[`New Icon Format`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/New-Icon-Format)**
-- **[`New Lua Content`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/New-Lua-Content)**
-- **[`Note Skins`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Note-Skins)**
+- **[`[New Icon Format]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/New-Icon-Format)**
+- **[`[New Lua Content]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/New-Lua-Content)**
+- **[`[Note Skins]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Note-Skins)**
