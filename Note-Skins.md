@@ -84,7 +84,7 @@ in case you need to see how it looks like again for whatever reason, here is how
 You pretty much do the same thing here, so, here’s the example again:
 
 ```haxe
-case ‘captain’
+case ‘captain’:
         skin = ‘Skins/CaptainNotes’;
         doAntialiasing = false;
 ```
