@@ -21,6 +21,42 @@ end
 
 Yeah, yeah, we get it, you want shaders, so, here they are, to get a better understanding of which shaders are which, I’d go look at the [shaders example](https://github.com/DEMOLITIONDON96/Demolition-Engine/blob/main/docs/shaders_example.lua) here.
 
+ALL SHADERS THAT YOU CAN USE AND HOW YOU WRITE THEM
+
+```
+addEffect1 = adds chromatics
+addEffect2 = adds scanline
+addEffect3 = adds grain
+addEffect4 = messes with the blur
+addEffect5 = adds a VCR effect
+addEffect6 = adds bambi effect
+addEffect7 = adds bambi effect
+addEffect8 = adds bambi effect
+addEffect9 = inverts the color
+addEffect10 = adds greyscale
+addEffect11 = adds grayscale
+addEffect12 = messes with the X, Y, and Z
+addEffect13 = adds a bloom
+die = clears effects
+```
+
+```
+addEffect1(camera, chromeOffset)
+addEffect2(camera)
+addEffect3(camera, grainSize, LumAmount)
+addEffect4(camera, blurAmount)
+addEffect5(camera)
+addEffect6(camera, waveSpeed, waveFrq, waveAmp)
+addEffect7(camera, waveSpeed, waveFrq, waveAmp)
+addEffect8(camera, waveSpeed, waveFrq, waveAmp)
+addEffect9(camera)
+addEffect10(camera)
+addEffect11(camera)
+addEffect12(camera, x, y, z)
+addEffect13(camera, intensity, blurAmout)
+die(camera)
+```
+
 Here’s an example with the usage of shaders on the opponent and icon:
 
 ```lua
