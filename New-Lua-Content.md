@@ -68,4 +68,18 @@ function onCreatePost()
 end
 ```
 
+# loadCredits Function
+
+### It loads into the CreditsState, what else do you want?
+
+Example Script provided by Cherif107:
+
+```lua
+function onEvent(name, v1, v2)
+  if name == 'loadCredits' then
+         loadCredits(v1) --v1 is the song ex: offsetSong
+         end
+      end
+```
+
 There is more to come to this page, so, stick around :)
