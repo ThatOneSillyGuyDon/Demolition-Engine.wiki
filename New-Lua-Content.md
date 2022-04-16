@@ -61,10 +61,12 @@ Here’s an example with the usage of shaders on the opponent and icon:
 
 ```lua
 function onCreatePost()
-    addEffect1('dad', 0.002);
-    addEffect1('iconP2', 0.025);
-    addEffect4('dad', 0, true, false, true);
-    addEffect4('iconP2', 0.3, true, true, true);
+    addEffect1('camGame', 0.00500);
+    addEffect1('hud', 0.00500);
+    addEffect1('other', 0.00500);
+    addEffect4('camGame', 0, true, true, true);
+    addEffect4('hud', 0.3, true, true, true);
+    addEffect4('other', 0.3, true, true, true);
 end
 ```
 
