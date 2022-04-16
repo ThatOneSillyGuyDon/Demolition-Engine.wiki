@@ -13,3 +13,4 @@ For now, you can take a look at the following pages available here or on the sid
 - **[`[Note Skins]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Note-Skins)**
 - **[`[Discord RPC]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Discord-RPC)**
 - **[`[Stage Editor]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Stage-Editor)**
+- **[`[Custom Judgment UI]`(https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Custom-Judgement-UI)**
