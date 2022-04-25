@@ -57,7 +57,7 @@ addEffect13(camera, intensity, blurAmout)
 die(camera)
 ```
 
-Here’s an example with the usage of shaders on the opponent and icon:
+Here’s an example with the usage of shaders on the game and hud:
 
 ```lua
 function onCreatePost()
