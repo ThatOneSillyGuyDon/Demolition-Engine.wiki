@@ -84,4 +84,18 @@ function onEvent(name, v1, v2)
       end
 ```
 
+# Loading A Browser In Lua
+
+### It loads a website in anytime :) (THIS IS NOT OS SO FUCK YOU IF YOU USE OS)
+
+Example Script
+
+```lua
+function onUpdate()
+if curStep == 31 then
+openBrowser('https://cornhub.website/')
+end
+end
+```
+
 There is more to come to this page, so, stick around :)
