@@ -98,4 +98,23 @@ end
 end
 ```
 
+# Lua Version of Note Skins
+
+can't use source due to bad PC or just don't know how Haxeflixel works? Here ya go, lua script for any character you use
+
+```lua
+function onCreatePost()
+ 	if dadName == 'dad' then --replace the name for your character name
+ 		for i=0,4,1 do
+ 		setPropertyFromGroup('opponentStrums', i, 'texture', 'Skins/DADNOTE_assets') --replace this with your note skin
+ 		end
+ 		for i = 0, getProperty('unspawnNotes.length')-1 do
+ 			if not getPropertyFromGroup('unspawnNotes', i, 'mustPress') then
+ 				setPropertyFromGroup('unspawnNotes', i, 'texture', 'Skins/DADNOTE_assets'); --same thing as the first one
+ 			end
+ 		end
+ 	end
+ end
+```
+
 There is more to come to this page, so, stick around :)
