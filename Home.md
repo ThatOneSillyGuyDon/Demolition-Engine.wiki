@@ -10,7 +10,6 @@ For now, you can take a look at the following pages available here or on the sid
 
 - **[`[New Icon Format]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/New-Icon-Format)**
 - **[`[New Lua Content]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/New-Lua-Content)**
-- **[`[Note Skins]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Note-Skins)**
 - **[`[Discord RPC]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Discord-RPC)**
 - **[`[Stage Editor]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Stage-Editor)**
-- **[`[Custom Judgment UI]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Custom-Judgement-UI)**
+- **[`[Source Code Content]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Source-Code-Content)**
