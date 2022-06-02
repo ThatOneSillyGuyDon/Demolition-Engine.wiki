@@ -11,6 +11,5 @@ For now, you can take a look at the following pages available here or on the sid
 - **[`[New Icon Format]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/New-Icon-Format)**
 - **[`[New Lua Content]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/New-Lua-Content)**
 - **[`[Discord RPC]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Discord-RPC)**
-- **[`[Stage Editor]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Stage-Editor)**
 - **[`[New Source Code Content]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Source-Code-Content)**
 - **[`[Audio Files]`](https://github.com/DEMOLITIONDON96/Demolition-Engine/wiki/Audio-File-Type-Compatibility)**
